@@ -1,0 +1,11 @@
+{
+  "title": "Mimiqo",
+  "description": "Engage in fun team-based games with customizable scoring and interactive modes like mimics and drawing, perfect for parties and gatherings.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
